@@ -1,0 +1,4 @@
+/* Estilos fuera de Tailwind */
+.kbd { @apply inline-flex items-center justify-center px-1.5 py-0.5 rounded border border-slate-600 bg-slate-800 text-slate-200; }
+canvas { image-rendering: pixelated; touch-action: none; }
+#touchControls button { @apply text-3xl text-slate-200 font-bold; }
